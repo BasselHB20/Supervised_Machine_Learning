@@ -98,7 +98,7 @@ Creating 2 Pipeline:
 
   - Matplotlib — Visualizations and confusion matrix heatmaps
 
-  - Scikit-Learn — Preprocessing, Logistic Regression, SVC, Random Forest, and model evaluation
+  - Scikit-Learn — Preprocessing, Linear Regression, Logistic Regression, SVC, Random Forest, and model evaluation
 
 
 
