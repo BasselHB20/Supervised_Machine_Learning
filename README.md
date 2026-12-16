@@ -45,7 +45,7 @@ Creating 2 Pipeline:
     - converts str features into numerical featurs and scales numercial columns who has wide range of values
     - using for linear algorthims like: [Logistic Regression - SVM - Linear Regression]
 * x_nonlinear_transformer:
-    - converts str features into numerical featurs and scales numercial columns who has wide range of values
+    - converts str features into numerical featurs and adding numercial columns without scalling
     - using for linear algorthims like : [Random forest]
 
 
@@ -77,17 +77,17 @@ Creating 2 Pipeline:
 
       - What it shows: Side-by-side confusion matrices comparing Logistic Regression, SVC, and Random Forest on the test set.
       - Key insight:
-        * Logistic Regression achieved the highest churn recall (77.8%, catching 291 out of 374 churners) with an overall accuracy of 74.7% ($F_1 = 0.620$).
-        * SVC performed closely behind with 76.7% churn recall (287/374) and 73.2% accuracy ($F_1 = 0.603$).
+        * SVC achieved the highest churn recall (80 %, catching 290 out of 374 churners) with an overall accuracy of 74% ($F_1 = 0.710$).
+        * Logistic Regression performed closely behind with 79.5% churn recall (293/374) and 74% accuracy ($F_1 = 0.70$).
         
-        * Random Forest achieved the highest overall accuracy (75.5%) and lowest false positives (152), but missed more actual churners (48.4% recall, catching 181/374).
+        * Random Forest achieved the highest overall accuracy (77%) but missed more actual churners (48.4% recall, catching 182/374).
       
 
       * Best Model Confusion Matrix (cm_best_model.png)  
       ![ Best Model Confusion Matrix](images/cm_best_model.png)  
-        - What it shows: Detailed confusion matrix for the tuned Logistic Regression model (TN = 761, FP = 274, FN = 82, TP = 292).
+        - What it shows: Detailed confusion matrix for the tuned  Random Forest model (TN = 782, FP = 293, FN = 81, TP = 253).
         - Key insight: 
-          * Selected as the best model for customer retention because it minimizes False Negatives (FN = 82), successfully identifying 78.1% of at-risk customers (292 / 374) before they leave.
+          * Selected as the best model for customer retention because it minimizes False Negatives (FN = 81), successfully identifying 78.3% of at-risk customers (293 / 374) before they leave.
 
 ## Technologies Used
   - Python 3.x
